@@ -1,0 +1,33 @@
+
+.flex1{
+  display: flex;
+  border: 2px solid bisque;
+}
+
+.card{
+  margin: 1px;
+}
+
+.cat{
+  display: flex;
+  margin: 10px;
+  width: 70px;
+  align-items: center;
+}
+
+.reg{
+  position: relative;
+  border: 2px solid black;
+  box-shadow: 10px 10px 10px 10px rgb(177, 177, 206);
+  top: 50px;
+  padding: 50px;
+  
+}
+.otp{
+    margin-left: 40%;
+    margin-top: 5%;
+    width: 420px;
+    height: 250px;
+    box-shadow: 10px 10px 10px 10px rgb(122, 122, 152);
+    padding: 45px;
+}
